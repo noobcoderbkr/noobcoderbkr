@@ -21,7 +21,7 @@ Flutter(Dart) + Python 데스크톱 앱, Raspberry Pi 기반 IoT/임베디드 �
 ## Selected Projects
 
 ### 1. [RegionCompositor](https://github.com/noobcoderbkr/region-compositor) `Public`
-> **Flutter Windows 데스크톱 이미지 영역 합성 앱** · `Flutter` `Dart` `Python` `Pillow` `GitHub Actions`
+> **Stable Diffusion 게임 스프라이트 제작용으로 설계된 Flutter Windows 이미지 영역 합성 앱** · `Flutter` `Dart` `Python` `Pillow` `GitHub Actions`
 
 - **아키텍처**: Flutter UI와 로컬 headless Python/Pillow 워커를 분리해 서버·AI 모델·API 키 없이 100% 로컬에서 처리
 - **성능 최적화**: 128 MiB 디코딩 픽셀 캐시, 경량 무손실 미리보기 PNG 압축, 불필요한 베이스 이미지 복사 제거로 **4K(3840×2160) 반복 미리보기 처리 시간 609.3 ms → 221.1 ms (약 2.76× 단축)**
