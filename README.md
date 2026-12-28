@@ -28,7 +28,7 @@ Flutter(Dart) + Python 데스크톱 앱, Raspberry Pi 기반 IoT/임베디드 �
 - **정합성 검증**: **27개 픽셀 회귀 기준값** 유지, 원본 해상도 PNG 저장 시 캐시 우회(직접 원본 로드), 미리보기 11프레임 픽셀 동일성 확인
 - **배포/품질**: 단일 Setup EXE + 휴대용 ZIP + `SHA256SUMS.txt`, 한/영 UI 실시간 전환, GitHub Actions Windows CI
 
-### 2. Extended Gallery `Private`
+### 2. [Extended Gallery](https://github.com/noobcoderbkr/Extended-Gallery) `Public`
 > **대량 다중 폴더 Windows 사진 슬라이드쇼 뷰어** · `Flutter` `Python` `Pillow` `Windows`
 
 - **성능 최적화**: 디렉터리 엔트리 재사용(심볼릭 링크·Windows reparse point는 개별 해석 유지)으로 **25폴더 / 사진 10,000장 + 기타 2,000파일 스캔 시간 1.1115 s → 0.1143 s (약 9.7× 단축)**
