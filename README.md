@@ -35,13 +35,19 @@ Flutter(Dart) + Python 데스크톱 앱, Raspberry Pi 기반 IoT/임베디드 �
 - **검증**: Python 테스트 **59개**, Flutter 테스트 **25개**, 정적 분석 및 Python 미설치 단독 EXE 스모크 테스트 자동화
 - **배포**: Python 환경 없이 실행되는 Windows x64 단독 EXE, 한/영 언어 전환
 
-### 3. HD Black Box `Private`
+### 3. [ESP32 4-Key BLE Macro Pad](https://github.com/noobcoderbkr/esp32-4key-ble-macropad) `Public`
+> **DOIT ESP32 + Cherry MX 4키 블루투스 매크로 키패드** · `ESP32` `NimBLE` `C++` `Arduino` `3D Printing (STL)`
+
+- **기구 설계 반복 개선**: 핀 상향(Pins-UP) 실장, USB-C 라운드 컷아웃(`R2.0 mm`), 타이바 보강 U-포크 클램프, 핀/듀폰 여유 `0.83 mm`, 상판 배선 여유 `10.9 mm` (`v4 → v10` 서포트 불필요 watertight STL 3종)
+- **펌웨어**: `NimBLE` 기반 `ESP_PWR_LVL_P9`, 12 ms 디바운스, 150 ms 재연결 유예, 연결 해제 시 상태 초기화, `GPIO 12` 스트래핑 핀 가이드
+
+### 4. HD Black Box `Private`
 > **Raspberry Pi 4 전후방 블랙박스 · 백엔드 · 관제 시스템** · `Raspberry Pi` `Python` `Docker` `MQTT` `Kakao Maps`
 
 - **구성**: Pi 4 듀얼 카메라(IMX219/OV5647)·GPS·ADXL345 충격 감지·부저 → Docker 백엔드(원본 저장·재생 변환·영상-지도 동기화 API) → Mosquitto MQTT 기기별 ACL 중계
 - **보안/CI**: 알려진 기본 삭제 비밀번호 제거 및 서버 측 인증 유지, MQTT 공개 제어 기본값 `0`(default-deny) 전환, Compose 검증 CI 구성
 
-### 4. Project Box Monitor `Private`
+### 5. Project Box Monitor `Private`
 > **Raspberry Pi 터치 LCD · 웹 통합 모니터링 대시보드** · `Cloudflare Workers` `JavaScript` `Raspberry Pi`
 
 - **아키텍처**: 로그인 브라우저/LCD → Cloudflare Worker → Access로 보호된 Tunnel → 로컬 읽기 전용 게이트웨이
@@ -61,5 +67,5 @@ Flutter(Dart) + Python 데스크톱 앱, Raspberry Pi 기반 IoT/임베디드 �
 | :--- | :--- |
 | **Desktop / Mobile** | Flutter, Dart, Windows x64 Packaging, Inno/Single-EXE |
 | **Backend / Processing** | Python, Pillow, Node.js, Cloudflare Workers |
-| **IoT / Infra** | Raspberry Pi 4, Docker, Mosquitto MQTT, GitHub Actions CI |
+| **IoT / Hardware** | ESP32 (NimBLE), Arduino C++, Raspberry Pi 4, Docker, MQTT, FDM 3D CAD (STL) |
 | **Frontend / Maps** | JavaScript, HTML/CSS, Kakao Maps |
