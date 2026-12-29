@@ -8,7 +8,7 @@
 
 - **[RegionCompositor](https://github.com/noobcoderbkr/region-compositor)** — Stable Diffusion으로 게임 스프라이트를 만들 때 두 이미지에서 원하는 영역만 골라 합성하려고 만든 Windows 앱입니다. Flutter 화면에 Python/Pillow 엔진을 로컬로 붙였고, 4K 미리보기 캐싱으로 반복 처리 시간을 609.3ms에서 221.1ms로 줄였습니다(기존 픽셀 기준값 27개 유지).
 - **[Extended Gallery](https://github.com/noobcoderbkr/Extended-Gallery)** — 여러 폴더에 흩어진 사진을 한꺼번에 슬라이드쇼로 보려고 만든 Windows 뷰어입니다. 폴더 25개(사진 10,000장) 스캔을 1.11s에서 0.11s로 줄였고, Python/Flutter 테스트와 단독 EXE 빌드를 묶어 두었습니다.
-- **[ESP32 4-Key BLE Macro Pad](https://github.com/noobcoderbkr/esp32-4key-ble-macropad)** — DOIT ESP32와 Cherry MX 스위치 4개로 만든 블루투스 매크로 키패드입니다. Arduino/NimBLE 펌웨어와 서포트 없이 출력되는 3D 프린팅 케이스(`v4 → v10`) STL을 올려 두었습니다.
+- **[ESP32 4-Key BLE Macro Pad](https://github.com/noobcoderbkr/esp32-4key-ble-macropad)** — DOIT ESP32와 Cherry MX 스위치 4개로 만든 블루투스 매크로 키패드입니다. Arduino/NimBLE 펌웨어와 서포트 없이 출력되는 3D 프린팅 케이스(`v4 → v14`) STL을 올려 두었습니다.
 - **[pleos_GGWUNG_R (꿩알)](https://github.com/CHAEMUNJEONG/pleos_GGWUNG_R)** — 현대자동차그룹 차량용 앱 공모전 시제품에 같이 참여했습니다(주행 점수 · 탐험 스탬프 · 주간 리그).
 
 ## 비공개로 작업 중인 것들
